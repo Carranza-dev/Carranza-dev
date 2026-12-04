@@ -15,7 +15,7 @@ Construyo aplicaciones web de punta a punta con **Next.js, React, TypeScript, No
 | **[Sistema de Reserva de Salones VOAE](https://github.com/Carranza-dev/reserva-salones-voae)** · [demo](https://reserva-salas-voae.vercel.app) | Sistema en producción que reemplazó el formulario en papel para 4 salas de la UNAH. ~100 solicitudes procesadas, 117 pruebas automatizadas, 4 roles con Row Level Security. | Next.js 15, TypeScript, Supabase, Vitest |
 | **PROCAD (VOAE)** | Sistema completo: función AWS Lambda con 136 pruebas y frontend en React, sobre la base de datos institucional en SQL Server. | Node.js, TypeScript, AWS Lambda, SQL Server, React |
 | **Bóveda VOAE** | Gestor de credenciales con cifrado de extremo a extremo en el navegador y bitácora de auditoría. | Next.js, Supabase, Web Crypto |
-| **Inventario Elixir Perfumes** | PWA que convierte el celular en lector de códigos de barras para ventas e inventario. | Next.js 16, Supabase, ZXing |
+| **[Inventario Elixir Perfumes](https://github.com/Carranza-dev/inventario-elixir-perfumes)** | PWA que convierte el celular en lector de códigos de barras para las ventas y el inventario de mi negocio. | Next.js 16, Supabase, ZXing |
 | **[Maestro de Señas](https://github.com/Carranza-dev/Maestro-de-Senas)** | Reconoce en tiempo real las 27 letras del alfabeto dactilológico con una red neuronal, 100 % sin conexión. | Python, MediaPipe, TensorFlow |
 | **[Beesness](https://github.com/Carranza-dev/beesness-app)** · [demo](https://beesness-app.vercel.app) | Demo de un ecosistema de 5 apps de movilidad y envíos con gamificación. | JavaScript |
 
