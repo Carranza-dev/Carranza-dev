@@ -23,9 +23,9 @@ Construyo aplicaciones web de punta a punta con **Next.js, React, TypeScript, No
 
 ## 🛠️ Tecnologías
 
-**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · Vite
-**Backend y nube:** Node.js · APIs REST · AWS (Lambda, API Gateway, S3, CloudFront) · Supabase · Vercel
-**Datos:** SQL Server · PostgreSQL · MySQL · Python · TensorFlow
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · Vite  
+**Backend y nube:** Node.js · APIs REST · AWS (Lambda, API Gateway, S3, CloudFront) · Supabase · Vercel  
+**Datos:** SQL Server · PostgreSQL · MySQL · Python · TensorFlow  
 **Calidad y herramientas:** Vitest · Git · GitHub · desarrollo asistido por IA (Claude Code, GitHub Copilot)
 
 ## 📜 Certificaciones
